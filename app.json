@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "AndroidLikeTizen",
+    "slug": "android-like-tizen",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "androidliketizen",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.androidliketizen"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0D0D0D",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "package": "com.androidliketizen",
+      "permissions": [
+        "SYSTEM_ALERT_WINDOW",
+        "QUERY_ALL_PACKAGES"
+      ],
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-screen-orientation",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 34,
+            "targetSdkVersion": 34,
+            "buildToolsVersion": "34.0.0"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
